@@ -19,4 +19,4 @@
 **기타** Docker · 동시성 제어 · ADR 기반 의사결정 기록
 
 ### 링크
-📝 [velog 기술 블로그](https://velog.io/@data_sy)
+📝 [기술 블로그](https://data-sy.github.io)
